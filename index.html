@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Alumnos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>Dashboard de Estadísticas de Alumnos</h1>
+    <div id="dashboard">
+        <div id="lista-alumnos">
+            <h2>Lista de Alumnos</h2>
+            <ul id="alumnos-list"></ul>
+        </div>
+        <div id="estadisticas">
+            <h2>Estadísticas</h2>
+            <p id="promedio"></p>
+            <p id="mejor-alumno"></p>
+            <p id="peor-alumno"></p>
+        </div>
+        <div id="grafico">
+            <h2>Gráfico de Notas</h2>
+            <div id="barras"></div>
+        </div>
+        <button id="generar-pdf">Generar PDF</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

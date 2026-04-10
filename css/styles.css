@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1565c0;
+}
+
+h1 {
+    text-align: center;
+    color: #0d47a1;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+#dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#lista-alumnos, #estadisticas, #grafico {
+    background: #ffffff;
+    border: 1px solid #90caf9;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+#lista-alumnos:hover, #estadisticas:hover, #grafico:hover {
+    transform: translateY(-5px);
+}
+
+#lista-alumnos {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+#estadisticas {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+#grafico {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+}
+
+#alumnos-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#alumnos-list li {
+    background: #e3f2fd;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #2196f3;
+}
+
+#estadisticas p {
+    font-size: 1.2em;
+    margin: 10px 0;
+    color: #1976d2;
+}
+
+.barra {
+    width: 50px;
+    background: linear-gradient(180deg, #42a5f5, #1976d2);
+    transition: 0.5s;
+    margin: 0 10px;
+    display: inline-block;
+    vertical-align: bottom;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+}
+
+.barra:hover {
+    background: linear-gradient(180deg, #64b5f6, #42a5f5);
+}
+
+#barras {
+    display: flex;
+    align-items: flex-end;
+    height: 250px;
+    justify-content: center;
+    border-bottom: 2px solid #1565c0;
+    padding-bottom: 10px;
+}
+
+button {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin: 20px auto;
+    display: block;
+}
+
+button:hover {
+    background: #1565c0;
+}
